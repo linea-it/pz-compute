@@ -1,0 +1,9 @@
+# Rubin/LSSTComCam A_band / E(B-V), in ugrizy order.
+# Pinned by the audited DP1 v2 workflow and Rubin project catalog definitions.
+sfd_a_ebv:
+  u: 4.81
+  g: 3.64
+  r: 2.70
+  i: 2.06
+  z: 1.58
+  y: 1.31
