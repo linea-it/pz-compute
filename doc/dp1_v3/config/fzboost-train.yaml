@@ -1,0 +1,29 @@
+zmin: 0.0
+zmax: 3.0
+nzbins: 301
+nondetect_val: .nan
+mag_limits:
+  u_gaap1p0Mag: 26.4
+  g_gaap1p0Mag: 27.8
+  r_gaap1p0Mag: 27.1
+  i_gaap1p0Mag: 26.7
+  z_gaap1p0Mag: 25.8
+  y_gaap1p0Mag: 24.6
+redshift_col: redshift
+retrain_full: true
+trainfrac: 0.75
+seed: 1138
+bumpmin: 0.02
+bumpmax: 0.35
+nbump: 40
+sharpmin: 0.7
+sharpmax: 2.1
+nsharp: 30
+max_basis: 50
+basis_system: cosine
+regression_params:
+  max_depth: 8
+  learning_rate: 0.3
+  objective: reg:squarederror
+include_mag_err: true
+use_weights: false
